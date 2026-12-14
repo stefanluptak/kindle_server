@@ -2,7 +2,7 @@ on:
   push:
   workflow_dispatch:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "23 * * * *"
 
 jobs:
   generate-image:
